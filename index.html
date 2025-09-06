@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <a href="#" class="logo">
+  <img src="assets/logo.png" alt="Monotree Logo">
+</a>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      
+      <nav class="main-nav">
+        <a href="#">Product</a>
+        <a href="#">Why us?</a>
+        <a href="#">Cases</a>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="book-demo">Book a demo</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="hero">
+  <div class="wrap hero-grid">
+    
+    <!-- LEFT TEXT -->
+    <div class="hero-left">
+      <h1 class="hero-title">Put people <span class="break">first</span></h1>
+      <p class="hero-sub">
+        Fast, user-friendly and engaging — transform HR into people and culture, 
+        and streamline your daily operations with your own branded app.
+      </p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary" id="bookDemoTop">Book a demo</button>
+        <a class="link-ghost" href="#">See all features →</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value">4.9</span>
+          <span class="stat-label">Average user rating</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">75.2%</span>
+          <span class="stat-label">Average daily activity</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">4.2</span>
+          <span class="stat-label">Average daily app opens</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-right">
+      <div class="mockup-card">
+        <img src="assets/hero-collaboration.jpg" alt="Background art" class="bg-art">
+        <div class="app-mockup">
+          <img src="assets/mobilegreen.png" alt="App mockup">
+        </div>
+
+        <div class="floating-card floating-1">
+          <div class="fc-inner">
+            <div class="fc-value">82%</div>
+            <div class="fc-label">Engagement</div>
+          </div>
+        </div>
+
+        <div class="floating-card floating-2">
+          <div class="fc-inner small">
+            <div class="fc-value smallv">New</div>
+            <div class="fc-label">AI Chat Bot</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <section class="features">
+      <div class="wrap">
+        <ul class="feature-list">
+          <li><h3>Communication & Social</h3><p>A fully functional social network for your workplace.</p></li>
+          <li><h3>Onboarding & Training</h3><p>Easy courses, handbooks and onboarding flows.</p></li>
+          <li><h3>Operations & Forms</h3><p>To-do lists, forms and daily checklists to streamline work.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="clients">
+      <div class="wrap">
+        <h4>Trusted by</h4>
+        <div class="client-logos">
+          <div class="logo">Cofoco</div>
+          <div class="logo">Bones</div>
+          <div class="logo">Madklubben</div>
+          <div class="logo">Fårup</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="wrap">
+        <h4>What do our customers say?</h4>
+        <div class="testimonial-wrap">
+          <button class="carousel-btn" id="prevTest">◀</button>
+          <div class="testimonial" id="testimonial">
+            <blockquote id="t-quote">"Monotree helped create a community across our restaurants. It's great to collaborate with Monotree; it's dynamic..."</blockquote>
+            <div class="t-meta">— Mia Birk, Restaurantchef, Madklubben</div>
+          </div>
+          <button class="carousel-btn" id="nextTest">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-wrap">
+        <h3>Get your app in a few days.</h3>
+        <button class="btn btn-primary" id="bookDemoBottom">Book a demo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> Monotree ApS</div>
+      <nav>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
